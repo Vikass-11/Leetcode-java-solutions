@@ -1,3 +1,4 @@
+import java.util.*;
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
         int[] arr=new int[101];
